@@ -23,6 +23,8 @@ Search finds 158,000 villages, towns, deserts, peaks, glaciers, lakes and dams (
 
 Open the site and choose "Add to Home screen" (Android Chrome: ⋮ menu; iPhone Safari: Share). No app store, no account.
 
+**Android widget** (time, date, weather; tap the date for your calendar): [download mausam-widget.apk](https://github.com/AbdulJAbbarMahar/mausam/releases/download/widget/mausam-widget.apk), open it, allow the install, choose a place and press "Add widget to home screen". The code is in `widget/`; `.github/workflows/widget.yml` builds it and tries it on an emulator. It does not update itself: to take a newer one, uninstall it first.
+
 ## Other apps, and what is different here
 
 Pakistan already has [Pak Weather](https://play.google.com/store/apps/details?id=com.pmd.kissan) (Met Department, three-day forecast), [NDMA Disaster Alert](https://play.google.com/store/apps/details?id=com.mobileapp.ndmaalert), motorway condition apps, [Madadgar](https://play.google.com/store/apps/details?id=pk.madadgar.balochistan) and [OutdoorAdvisor](https://apps.apple.com/us/app/outdooradvisor-aqi-smog/id6763982833) (iPhone, with paid extras). Mausam is free with no ads and no account, runs on any phone, covers any village for 15 days, puts official warnings and motorway status next to plain advice, and publishes how often its own estimates are right. It does **not** send phone notifications, which several of those do.
