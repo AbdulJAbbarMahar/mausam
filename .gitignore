@@ -1,2 +1,7 @@
 raw/
 __pycache__/
+widget/out/
+widget/shots/
+widget/*.apk
+widget/*.idsig
+widget/res/drawable/icon.png

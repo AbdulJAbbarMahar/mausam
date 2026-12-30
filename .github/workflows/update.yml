@@ -3,6 +3,7 @@ name: Update data and publish
 on:
   push:
     branches: [main]
+    paths-ignore: ['widget/**', '.github/workflows/widget.yml']
   schedule:
     - cron: '30 1 * * *'
   workflow_dispatch:
