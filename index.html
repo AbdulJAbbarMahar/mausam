@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://api.open-meteo.com https://geocoding-api.open-meteo.com https://flood-api.open-meteo.com https://archive-api.open-meteo.com https://climate-api.open-meteo.com https://air-quality-api.open-meteo.com https://seasonal-api.open-meteo.com https://marine-api.open-meteo.com https://earthquake.usgs.gov https://mesonet.agron.iastate.edu https://www.gdacs.org https://api.worldbank.org https://www.ncei.noaa.gov https://gml.noaa.gov https://www.star.nesdis.noaa.gov https://power.larc.nasa.gov https://cap-sources.s3.amazonaws.com https://130.nhmp.gov.pk">
+<meta name="theme-color" content="#102242">
+<title>Mausam: Pakistan weather, climate and safety</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+</head>
+<body data-sky="partly">
+<canvas id="sky" aria-hidden="true"></canvas>
+<header>
+  <h1>Mausam</h1>
+  <div id="search"></div>
+  <button id="locate" type="button">📍 My location</button>
+  <button id="install" type="button" hidden>📲 Install app</button>
+</header>
+<nav id="tabs" aria-label="Sections"></nav>
+<main>
+  <p id="note" class="soft" role="status"></p>
+  <section id="today" hidden></section>
+  <section id="map" hidden></section>
+  <section id="travel" hidden></section>
+  <section id="why" hidden></section>
+  <section id="rivers" hidden></section>
+  <section id="rain" hidden></section>
+  <section id="climate" hidden></section>
+  <section id="world" hidden></section>
+  <section id="help" hidden></section>
+</main>
+<footer>
+  <p><strong>Not an official warning service.</strong> Follow PMD, NDMA and the Motorway Police.</p>
+  <p>Weather, air, river, sea and climate data: <a href="https://open-meteo.com/en/licence">Open-Meteo</a> (CC BY 4.0, including Copernicus and GloFAS). Backup history: NASA POWER. Places: <a href="https://www.geonames.org/">GeoNames</a> (CC BY 4.0). Airport visibility: <a href="https://mesonet.agron.iastate.edu/">Iowa Environmental Mesonet</a>. Official warnings: <a href="https://www.pmd.gov.pk/">Pakistan Meteorological Department</a>. Road status: <a href="https://130.nhmp.gov.pk/travel-advisory">National Highways and Motorway Police</a>. Disasters: <a href="https://www.gdacs.org/">GDACS</a>. Earthquakes: USGS. Ocean indices, sea level, warming and CO₂: NOAA. Emissions: World Bank. Karachi tide gauge: PSMSL.</p>
+  <p>Your chosen place is sent to Open-Meteo and USGS to fetch its data. Nothing else is collected.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

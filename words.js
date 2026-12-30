@@ -1,0 +1,23 @@
+// Everything the home screen says, in plain words.
+export const WORDS = {
+  sky: { clear: 'Clear', partly: 'Partly cloudy', cloudy: 'Cloudy', rain: 'Rainy', storm: 'Stormy', snow: 'Snowy', fog: 'Foggy', smog: 'Smoggy', dust: 'Dusty', heat: 'Very hot' },
+  part: { morning: 'morning', day: 'day', evening: 'evening', night: 'night' },
+  headline: (sky, part) => [`${sky} ${part}`, ''],
+  in: place => `in ${place}`,
+  level: ['Good', 'Careful', 'Danger'],
+  air: [['Air is fine', 'A good time to be outside.'], ['Air is not good', 'Children, the elderly and people with breathing trouble should stay in.'], ['Air is unhealthy', 'Wear a mask outside. Keep windows shut.']],
+  rain: [['No rain expected', 'No umbrella needed.'], ['Rain likely today', 'Take an umbrella.'], ['Heavy rain or storm', 'Stay away from low roads and running water.']],
+  fog: [['Fog unlikely', 'Still call 130 before a long motorway trip.'], ['Fog possible', 'Call 130 before you leave. Daytime is safer.'], ['Thick fog likely', 'Avoid night travel. Call 130.']],
+  road: [['Travel looks normal', 'Drive safely.'], ['Travel with care', 'Wet or stormy roads. Slow down.'], ['Avoid travel if you can', 'Storm or very poor visibility.']],
+  temp: { fine: [['Comfortable', 'Dress as usual.']], cold: [null, ['Cold', 'Wear warm clothes. Never sleep with a gas heater on.'], ['Freezing', 'Watch for ice. Never sleep with a gas heater on.']], hot: [null, ['Hot', 'Drink water often.'], ['Dangerous heat', 'Stay in from 11 to 4. Check on old people and children.']] },
+  sun: [['Sun is mild', 'No special care needed.'], ['Sun is strong', 'Cover your head at midday.'], ['Sun is very strong', 'Avoid the midday sun.']],
+  todo: 'What should I do?', hours: 'Next 24 hours', days: 'Next 15 days', cities: 'Other cities', more: 'More details', alerts: 'Warnings', none: 'No warnings in the forecast.',
+  feels: 'Feels like', wind: 'Wind', humidity: 'Humidity', uv: 'Sun strength (UV)', sunrise: 'Sunrise', sunset: 'Sunset', now: 'Now', today: 'Today',
+  updated: t => `Updated ${t}`,
+  official: 'Official warnings · Met Department', officialNone: 'No official warning is in force for this place.', officialFail: 'Could not reach the official warnings. Check the Met Department.',
+  yourArea: 'Covers your area', elsewhere: 'Elsewhere in Pakistan',
+  motorways: 'Motorways right now', roadIssues: n => `${n} closure or fog notice${n > 1 ? 's' : ''}`, roadClear: 'No closure or fog notice right now', roadDown: 'Could not reach the Motorway Police. Call 130.',
+  chances: 'What is likely', tomorrow: 'Tomorrow', odds: { High: 'Watch out', Some: 'Possible', Low: 'Unlikely' },
+  hazard: { rain: 'Rain', storm: 'Thunderstorm', dust: 'Blowing dust', haze: 'Very hard to see (fog or smog)', hot: '40°C or hotter' },
+  learned: 'Learned from what airports really reported after past forecasts.', far: 'Learned at airports far from here, so trust these less.',
+};

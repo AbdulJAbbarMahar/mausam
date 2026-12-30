@@ -1,0 +1,13 @@
+{
+  "name": "Mausam: Pakistan weather and safety",
+  "short_name": "Mausam",
+  "description": "Weather, air, official warnings and road status for any place in Pakistan.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#102242",
+  "theme_color": "#102242",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
